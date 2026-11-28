@@ -1,0 +1,3 @@
+# The editors’ Greek text in its original markup
+
+Netz and Wilson’s XML joins 170v and 163r in one file. In the text body, separate folio milestones identify the columns. Line beginnings carry numbers. A gap element records missing text. Unclear readings and supplied text have different tags. For instance, 170v column 1 line 1 is a gap alone, while line 5 includes the uncertain letters ΞΟ between gaps. Read the part between each line beginning and the next field boundary. [Edition at source](https://archimedespalimpsest.net/Data/170v-163r/170v-163r_Arch21v_TEI_Netz-Wilson.xml) · [Local copy with original credits](170v-163r_Arch21v_TEI_Netz-Wilson.xml)

@@ -1,0 +1,3 @@
+# The waves in a book printed in 1912
+
+A plate in Marshall Everett’s *Wreck and Sinking of the Titanic*, scan leaf n207, contains the close version. Feature matching between the Smithsonian view and this plate gives 318 geometrically consistent matches, of which 278 fall below image row 380. A reader can also compare the crests by eye. This dates that foreground to the original publishing era and keeps modern scanning from being the sole explanation for the difference. [Book plate in context](https://archive.org/details/wrecksinkingofti00ever/page/n207/mode/1up) · [Bundled plate](everett-1912.jpg)

@@ -1,0 +1,3 @@
+# A clock offered for sale in 1956
+
+In Salem, Oregon, the 6 December 1956 *Capital Journal*, section 1 p. 13, carries a Meier & Frank advertisement for the General Electric Snooz-Alarm at $6.98. Look at the bottom left of the advertisement. It dates a retail offer. It gives no date for the invention of that function or the first sale worldwide. The 49-year comparison uses two different events, a patent grant and this specific advertisement. [Full newspaper page at the University of Oregon](https://oregonnews.uoregon.edu/lccn/sn90066132/1956-12-06/ed-1/seq-13/) · [Page PDF](https://oregonnews.uoregon.edu/lccn/sn90066132/1956-12-06/ed-1/seq-13.pdf)

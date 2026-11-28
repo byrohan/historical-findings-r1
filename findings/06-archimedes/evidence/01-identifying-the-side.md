@@ -1,0 +1,3 @@
+# Which side survives in which form?
+
+The project folio index, section 2, entries 2 and 4, distinguishes the two sides of folio 170. A Heiberg photograph preserves the recto. For the verso the source is his early twentieth-century reading, transmitted through the Netz–Wilson edition. A file indexed as 170v–163r can contain imagery or text from the facing portion. Its filename alone cannot establish the existence of a photograph of the missing verso. [Project folio index](https://archimedespalimpsest.net/Documents/Internal/FolioIndex.txt) · [Recto photographic witness](https://archimedespalimpsest.net/Data/170r-163v/170r-163v_Arch21r_Heiberg_visible_stitch.jpg)

@@ -1,0 +1,3 @@
+# The leaf actually found in Blois
+
+Victor Gysembergh matched Blois 73.7.52 to folio 123, containing material from *On the Sphere and Cylinder*. That recovery illustrates how a historic photograph can identify an excised leaf. It also supplies a direct check on the frequent confusion with folio 170. Of 20 records in the examined Blois manuscript catalogue, 73.7.52 alone was indexed as Greek. Nearby 73.7.50 and 73.7.51 are smaller Bible fragments. This catalogue search does not extend to unindexed holdings. [Study](https://hal.science/hal-05539526v2) · [Identified leaf](https://arca.irht.cnrs.fr/ark:/63955/md70ms35x092) · [Blois catalogue](https://arca.irht.cnrs.fr/collection/1459/manuscripts)

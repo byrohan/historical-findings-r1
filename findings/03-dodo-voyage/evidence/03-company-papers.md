@@ -1,0 +1,3 @@
+# What the company knew in October and December
+
+The October company paper still anticipates the William’s arrival. The minutes of 17–19 December report news of the ship through its purser, John Hunter. The dates of these papers describe company business. The journal supplies the precise Falmouth date. Together these records offer an independent check on a possible month misreading. [October paper 726](https://www.british-history.ac.uk/cal-state-papers/colonial/east-indies-china-japan/vol6/pp554-569#mt1-7) · [December minutes 766](https://www.british-history.ac.uk/cal-state-papers/colonial/east-indies-china-japan/vol6/pp579-601#mt1-15)

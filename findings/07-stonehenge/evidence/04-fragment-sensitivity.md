@@ -1,0 +1,3 @@
+# Does the fragment pick the same row consistently?
+
+Sample three strips of the published fragment photograph away from the ink. Search for each profile along all three rods in four wide frames, in both directions and at five plausible scales. Brightness puts the front rod first in 10 of 12 comparisons and the middle first in two. Red minus blue puts the rear first six times, the middle three and the front three. Repeated frames show the same scene and cannot be counted as independent identifications. All three rods also came from the same stone. The numerical evidence gives no stable second match. [Full set of scores](fragment-scores.csv) · [Profiles, extraction and matching procedure](../reproduce/)

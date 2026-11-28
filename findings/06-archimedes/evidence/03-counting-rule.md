@@ -1,0 +1,3 @@
+# Counting lines, gaps and supplied letters
+
+Keep text only while the milestone reads 170v1 or 170v2. Count a line as containing Greek if its character data includes any Greek letter, including uncertain readings, expansions and editorial supplies. Treat notes, XML attributes, line numbers and facsimile coordinates separately from text. Column 1 has 19 line entries, 9 with no Greek. Column 2 has 17, 15 with no Greek. Its two remaining entries contain supplied letters only. Every entry contains a gap. The CSV reports categories and Greek character content for each line. [Line inventory](line-inventory.csv) · [Parser](../reproduce/count_lines.py)

@@ -1,0 +1,3 @@
+# Two different gestures in Trautman’s patent
+
+U.S. patent 871,900 gives a filing date of 28 May 1907 and a grant date of 26 November. Drawing sheet 1 shows the push button above the clock. On PDF leaf 3, right column, lines 70–86, pressure on the button stops the sounding alarm. The time mechanism releases it, allowing the alarm to sound again. Trautman describes the person who turned it off and went back to sleep. Lines 87–96 explain the lasting shutoff produced by pressing and twisting. The patent specifies no number of minutes. [Official facsimile](facsimiles/1907-Trautman-USPTO.pdf) · [USPTO source](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/0871900) · [Alternate scan](facsimiles/1907-US871900.pdf)

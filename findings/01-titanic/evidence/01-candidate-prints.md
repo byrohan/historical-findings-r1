@@ -1,0 +1,3 @@
+# The two collection records
+
+The comparison starts with candidates 2 and 5 on a public iceberg list. One is a wide image with a small iceberg, held by the Library of Congress under item 2002721381. The other is a tighter view associated with Bernice Palmer, a passenger aboard Carpathia. Use the Smithsonian object’s 950-pixel derivative to reproduce the pixel coordinates. The objects and their catalogue histories are separate even where portions of their images coincide. [Candidate list](https://titanicswitch.com/titanicfacts.html) · [Library of Congress](https://www.loc.gov/item/2002721381/) · [Smithsonian object](https://www.si.edu/object/nmah_1416178) · [Palmer collection history](https://www.si.edu/spotlight/titanic-group/bernie-palmer-s-story)

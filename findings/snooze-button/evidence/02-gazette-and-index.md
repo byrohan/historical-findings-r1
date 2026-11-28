@@ -1,0 +1,3 @@
+# Two period checks on the inventor and issue date
+
+The 26 November 1907 *Official Gazette* shows the drawing and notice at the bottom of printed p. 993, continuing onto p. 994. The Commissioner’s alphabetical index for 1907, p. 557, links Trautman to patent 871,900 and Gazette volume 131, p. 993. These publications come from the same office. Their agreement catches a transcribed number, name or date without supplying independent evidence that a clock was manufactured. [Gazette, pp. 992–993](facsimiles/1907-Official-Gazette-pp992-993.jpg) · [Continuation](facsimiles/1907-Official-Gazette-pp994-995.jpg) · [Annual index](facsimiles/1907-Commissioner-index-p557.jpg)

@@ -1,0 +1,5 @@
+# What the museum actually has
+
+Nash et al. measured a 177 mm interior fragment. Both ends were fresh breaks. The strongest mottling is roughly 8–11 cm from one end. Its original orientation, position along its parent rod and angle facing the camera are unknown. Salisbury’s online accession SBYWM:2010R.240.1 describes two refitting pieces. Piece count at accession level cannot establish a third surviving parent rod. The museum’s director explained that the number came from a 2010 audit and that acquisition details were unknown. The fragment was recognised in 2019. [Salisbury object record](https://collections.salisburymuseum.org.uk/object/SBYWM:2010R.240.1) · [Nash et al., sections 2.3–2.4](https://doi.org/10.1371/journal.pone.0254760) · [Photograph of the fragment](https://doi.org/10.1371/journal.pone.0254760.g008)
+
+The published examination took place on 24 January 2020. Whether the two museum pieces together measure 177 mm, and when they separated, would reconcile the descriptions. Neither detail would by itself determine the parent rod’s position on the grass.

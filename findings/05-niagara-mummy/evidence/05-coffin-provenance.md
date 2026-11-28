@@ -1,0 +1,5 @@
+# Why the Douglas photograph cannot identify his shipment
+
+An early photograph shows three coffins. Its catalogue caption records two bodies in the coffins of other people. A separate historical account distinguishes another Niagara exhibit described as a warrior. Neither wounds nor decoration fix the repatriated man in one of the photographed cases. The photo is relevant to the shipment hypothesis and supplies no independent date for this body. [British Library, 1786.b.33,1(21)](https://searcharchives.bl.uk/catalog/040-003228085) · [*Mouseion*, pp. 312–313](https://dai.mun.ca/PDFs/classjour/Mouseion2005v53.pdf)
+
+A published analysis of a separate Douglas album records a more expensive mummy in double cases bought for £7. The amount identifies a transaction. The account supplies no securely identifying inscription or later record tying the purchased body to the man returned to Luxor. [Study of the Douglas album](https://www.academia.edu/167257458/Photographic_views_taken_in_Egypt_and_Nubia_by_James_Douglas_M_D_and_James_Douglas_Jr)

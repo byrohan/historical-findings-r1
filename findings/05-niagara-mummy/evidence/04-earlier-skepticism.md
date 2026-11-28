@@ -1,0 +1,3 @@
+# CT evidence and prior doubts
+
+A 2014 study of arm arrangements and CT evidence had already argued for later embalming. Crossed arms also occur among non-royal mummies in later periods. Neither reported radiocarbon range reaches the time of Ramesses I, around 1290 BCE. The dating discrepancy adds a concrete question about the testing history to an existing debate. [Elias, Lupton and Klales, pp. 49–62](https://www.academia.edu/6859158/Elias_J_Lupton_C_and_Klales_A_2014_Assessment_of_Arm_Arrangements_of_Egyptian_Mummies_in_Light_of_Recent_CT_Studies_Yearbook_of_Mummy_Studies_2_49_62) · [Museum’s discussion](https://carlos.emory.edu/Hes-Got-the-Look)

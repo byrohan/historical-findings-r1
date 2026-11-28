@@ -1,0 +1,3 @@
+# Why an earlier repeating alarm matters
+
+A useful test requires three events in sequence. A bell is already ringing, the sleeper deliberately silences it, and the clock sounds it again after a delay. Gaylord’s 1889 mechanism cycles between sound and silence automatically. A March 1907 newspaper describes an automatic alarm repeatedly going off on a buggy ride. The screen also examined Sharpe’s Swiss patent and the French Krimnitz–Wüsthoff patent. Merely finding that a bell rang twice cannot establish the intervention by the sleeper. [Gaylord specification](facsimiles/1889-Gaylord-US397850.pdf) · [Dixon front page](facsimiles/1907-03-05-Dixon-Evening-Telegraph-p1.pdf) · [Sharpe](facsimiles/1895-CH10146.pdf) · [Krimnitz and Wüsthoff](facsimiles/1907-FR370841.pdf)

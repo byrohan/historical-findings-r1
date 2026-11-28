@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+findings/01-titanic/reproduce/inputs/

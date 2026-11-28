@@ -1,0 +1,3 @@
+# Carter’s object card and the published claim
+
+The iron-bladed dagger is Carter 256k. Comelli et al. used portable X-ray fluorescence and reported the dagger measurements in table 1. In the discussion adjoining figure 6 they singled out Kharga among regional meteorites under a 10% criterion for both elements. This is the relevant claim to audit separately from the paper’s principal result on meteoritic origin. [Carter object card](https://tutankhamun.griffith.ox.ac.uk/object-cards/taa-i1256k2recto) · [Comelli et al., paper](https://doi.org/10.1111/maps.12664) · [Figure 6 and discussion](https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/articles/tuts_dagger_2016.pdf#page=7)

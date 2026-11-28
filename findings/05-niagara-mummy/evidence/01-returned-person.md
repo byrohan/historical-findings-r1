@@ -1,0 +1,3 @@
+# Following the individual from Niagara to Luxor
+
+The Carlos Museum acquired the Niagara collection in 1999. Its account singles out an unwrapped man with crossed arms who was examined in Atlanta and returned to Egypt in 2003. A contemporary Emory account records the repatriation discussion. This identifies the person under discussion without relying on royal resemblance or an undocumented coffin attribution. [Emory in 2003](https://news.emory.edu/emory-report-archive/erarchive/2003/April/erApril21/4_21_03firstperson.html) · [Carlos Museum retrospective](https://carlos.emory.edu/Hes-Got-the-Look)

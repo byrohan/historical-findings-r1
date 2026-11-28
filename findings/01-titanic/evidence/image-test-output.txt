@@ -1,0 +1,13 @@
+Fitted sky windows: 25 RANSAC inliers: 23
+Smithsonian pixels to LOC master pixels:
+ [[ 1.48536090e+00  2.00000000e-02  1.11542077e+03]
+ [-3.16227190e-02  1.49833333e+00  7.22249467e+02]
+ [ 0.00000000e+00  0.00000000e+00  1.00000000e+00]]
+held-out sky n 18 median r 0.442 range [0.172 0.625] shifted median 0.013
+foreground sea n 27 median r 0.011 range [-0.215  0.33 ] shifted median 0.034
+left ice face r -0.27
+dark cleft r 0.898
+right ice face r 0.704
+Everett feature matches: 361 affine inliers: 318 below row 380: 278
+Sky rows 285–322, x below 630: 82/211 = 38.9%; shift controls median 14.5%, max 19.4%
+Foreground sea rows 405–599: 55/708 = 7.8%; shift controls median 6.5%, max 8.3%

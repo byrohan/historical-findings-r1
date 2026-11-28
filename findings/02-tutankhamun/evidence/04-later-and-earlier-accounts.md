@@ -1,0 +1,3 @@
+# Checks against other versions and later measurements
+
+A conference abstract reports 0.58 wt% blade cobalt with a different uncertainty (±0.02). Coauthor Franco Porcelli discussed the comparison and cautioned about assigning a specific origin. A later blade study gives 0.2 ± 0.1 wt% cobalt across 13 spots. Measurements from different studies raise questions about sampling and calibration. Substituting a later estimate into the earlier paper would answer a different question. [Conference abstract 6508](https://www.hou.usra.edu/meetings/metsoc2016/pdf/6508.pdf) · [Porcelli’s account](https://iris.polito.it/handle/11583/2874755) · [Later blade study](https://doi.org/10.1111/maps.13787)
