@@ -1,4 +1,4 @@
-# Historical findings · Round 1
+# Historical Findings R1
 
 Two photographs listed as separate Titanic iceberg candidates share the same sky and details in the ice. The waves beneath them differ. That finding and six other historical investigations are documented here with the records and comparisons behind each conclusion.
 
