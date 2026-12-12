@@ -13,8 +13,9 @@ Two photographs listed as separate Titanic iceberg candidates share the same sky
 | [6. Archimedes’ missing page](findings/06-archimedes/) | Reproducible text count | The surviving Greek transcription of one missing side has 36 line entries. Twenty-four contain no Greek letters. |
 | [7. The missing Stonehenge core](findings/07-stonehenge/) | Open identification | The rear rod in a 1958 film is a candidate for the returned core. The surviving museum fragment cannot yet distinguish the two other rods. |
 | [Additional case. The snooze button](findings/snooze-button/) | Earlier patented design | Charles G. Trautman patented a press-to-silence alarm in 1907, 49 years before the documented GE retail advertisement. |
+| [Additional case. Atlantis’s missing archers](findings/atlantis-archers/) | Translation dropout | Plato’s levy for each Atlantean lot includes two archers. Five online copies of Jowett’s translation omit them, which removes 120,000 men from the total. |
 
-The six numbered investigations retain their original case numbers. The snooze-button investigation is an additional case. Each case opens with a short account and a **research trail** linking the initial observation to the records that tested it. Evidence files identify the source, the relevant page, object or timestamp, and the limits of the inference. Reproducible cases include data and a check that can be run locally.
+The six numbered investigations retain their original case numbers. The snooze-button and Atlantis investigations are additional cases. Each case opens with a short account and a **research trail** linking the initial observation to the records that tested it. Evidence files identify the source, the relevant page, object or timestamp, and the limits of the inference. Reproducible cases include data and a check that can be run locally.
 
 To check the published numbers in a fresh checkout, run `python3 methodology/verify.py`.
 

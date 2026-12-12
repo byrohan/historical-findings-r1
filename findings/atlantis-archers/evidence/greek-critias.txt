@@ -1,0 +1,7 @@
+# Plato, Critias, Greek text (J. Burnet, Platonis opera vol. 4, Oxford: Clarendon Press, 1905 printing, as published by the Perseus Digital Library, tlg0059.tlg032.perseus-grc2)
+# Source: https://github.com/PerseusDL/canonical-greekLit/blob/6d5136fa5a7b50578a054e2217be0cab6badc935/data/tlg0059/tlg032/tlg0059.tlg032.perseus-grc2.xml (file last changed 2026-11-10)
+# Passages copied with the XML markup removed. Label, Stephanus section, then the Greek.
+plain	118a	ἐπὶ μὲν θάτερα τρισχιλίων σταδίων, κατὰ δὲ μέσον ἀπὸ θαλάττης ἄνω δισχιλίων.
+ditch	118d	περὶ δὲ πᾶν τὸ πεδίον ὀρυχθεῖσα συνέβαινεν εἶναι τὸ μῆκος σταδίων μυρίων.
+lots	119a	τὸ δὲ τοῦ κλήρου μέγεθος εἰς δέκα δεκάκις ἦν στάδια, μυριάδες δὲ συμπάντων τῶν κλήρων ἦσαν ἕξ
+levy	119a-b	τὸν οὖν ἡγεμόνα ἦν τεταγμένον εἰς τὸν πόλεμον παρέχειν ἕκτον μὲν ἅρματος πολεμιστηρίου μόριον εἰς μύρια ἅρματα, ἵππους δὲ δύο καὶ ἀναβάτας, ἔτι δὲ συνωρίδα χωρὶς δίφρου καταβάτην τε μικράσπιδα καὶ τὸν ἀμφοῖν μετʼ ἐπιβάτην τοῖν ἵπποιν ἡνίοχον ἔχουσαν, ὁπλίτας δὲ δύο καὶ τοξότας σφενδονήτας τε ἑκατέρους δύο, γυμνῆτας δὲ λιθοβόλους καὶ ἀκοντιστὰς τρεῖς ἑκατέρους, ναύτας δὲ τέτταρας εἰς πλήρωμα διακοσίων καὶ χιλίων νεῶν.

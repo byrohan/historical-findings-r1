@@ -75,6 +75,11 @@ def main():
             and statuses == {"no_greek_letters": 24, "supplied_only": 2, "contains_readings": 10},
             "36 Archimedes lines and their text categories")
 
+    archers = run(cases / "atlantis-archers/reproduce/check_archers.py").lower()
+    require("passages with 'archers': 4 of 4" in archers and "online jowett 18" in archers
+            and "difference 120000" in archers and "online jowett copies with 'archers': 0 of 5" in archers,
+            "Atlantis archers omitted from five online copies")
+
     titanic, stone = cases / "01-titanic", cases / "07-stonehenge"
     marks = records((titanic / "evidence/mark-comparisons.csv").read_text())
     eligible = Counter(r["region"] for r in marks)

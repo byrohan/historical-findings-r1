@@ -11,3 +11,5 @@ The catalogue links in each case point to the institutions that hold the materia
 - **Snooze button.** Patent facsimiles, the 1907 Gazette and index, and the earlier newspaper record are credited in the [primary-source register](../findings/snooze-button/evidence/facsimiles/). The GE advertisement appears as a historical excerpt in the illustrated brief. The register links the complete newspaper page at the University of Oregon.
 
 For reuse of an institution's image, film or publication, consult the credit and terms on that source record.
+
+- **Atlantis archers.** The Greek passages are from the Perseus Digital Library’s Burnet text, which carries a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) licence in its file header, quoted at a fixed commit. The Jowett passages are short quotations from the 1875 and 1892 editions (public domain) and from the five online copies, each linked in the evidence tables.

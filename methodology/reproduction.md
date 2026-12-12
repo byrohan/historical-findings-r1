@@ -10,6 +10,7 @@ Run the following commands from the repository root. To check all seven publishe
 | [Niagara](../findings/05-niagara-mummy/evidence/reported-dates.csv) | `python3 findings/05-niagara-mummy/reproduce/check_ranges.py` compares the calendar-age intervals as reported. |
 | [Archimedes](../findings/06-archimedes/reproduce/) | `python3 findings/06-archimedes/reproduce/count_lines.py` reads the bundled edition and emits one row per line. |
 | [Stonehenge](../findings/07-stonehenge/reproduce/) | Run the fragment match from the bundled numerical profiles, then inspect the archive caption search and film timestamps. |
+| [Atlantis archers](../findings/atlantis-archers/) | `python3 findings/atlantis-archers/reproduce/check_archers.py` compares the Greek, printed Jowett and online Jowett passages in the bundled files and recomputes the headcount. |
 | [Snooze button](../findings/snooze-button/) | `python3 findings/snooze-button/reproduce/check_chronology.py` checks the interval and screening counts. The facsimiles folder also includes SHA-256 checksums. |
 
 The five text and arithmetic checks use Python 3's standard library. The photographic comparisons also use NumPy and OpenCV. Their environments, file identifiers and expected outputs are recorded in the two reproduction folders. Results from different image-processing builds can differ slightly.
